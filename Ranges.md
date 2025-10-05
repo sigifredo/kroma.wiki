@@ -1,8 +1,6 @@
-# Ranges
-
 Use a **range expression** to produce a sequence of numbers. Ranges are **inclusive** on the end bound.
 
-## Syntax
+# Syntax
 
 ```kroma
 start .. end
@@ -13,7 +11,7 @@ start .. end by step
 * `step`: optional number (can be integer or floating-point)
   * If omitted, the default is `1`.
 
-## Quick examples
+# Quick examples
 
 ```kroma
 1..4                 // [1, 2, 3, 4]
@@ -26,7 +24,7 @@ start .. end by step
 
 > Note: Descending ranges require a negative `step`. The behavior of `start > end` without an explicit negative step is not guaranteed.
 
-## What it returns
+# What it returns
 
 A list of numbers that you can iterate or pass to functions.
 
@@ -35,7 +33,7 @@ let xs = 1..4         // xs is [1, 2, 3, 4]
 print(xs)             // prints the list
 ```
 
-## Looping over a range
+# Looping over a range
 
 ```kroma
 for i in 1..4 {
@@ -62,7 +60,7 @@ for i in 7..1 by -2 {
 // prints: 7 5 3 1
 ```
 
-## Rules & edge cases
+# Rules & edge cases
 
 * Inclusive end: `start .. end` includes `end` if it aligns with the stepping.
 * Default step: `1` when step is omitted.
@@ -70,7 +68,8 @@ for i in 7..1 by -2 {
 * Zero step: `by 0` is not valid at runtime. The interpreter will error.
 * Floating-point steps: Termination is based on step accumulation; minor rounding may occur. Prefer steps like `0.5` over long repeating decimals.
 
-## Examples reference
+# Examples reference
+
 | Expression   | Result |
 |--------------|--------|
 | `1..4`         | `[1, 2, 3, 4]` |
@@ -80,7 +79,7 @@ for i in 7..1 by -2 {
 | `7..1 by -1.5` | `[7.0, 5.5, 4.0, 2.5, 1.0]` |
 | `5..5`         | `[5]` |
 
-## Common pitfalls
+# Common pitfalls
 
 * Use a negative step for descending ranges (e.g., `10..1 by -1`), not `10..1` alone.
 * Avoid `by 0` - it raises a runtime error.
