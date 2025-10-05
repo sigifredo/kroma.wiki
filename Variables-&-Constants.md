@@ -116,7 +116,7 @@ print x;       // ❌ runtime error: not defined yet
 let x = 10;
 ```
 
-## Errors (What You’ll See)
+# Errors (What You’ll See)
 
 * Use before declare / unknown identifier
   * Accessing or assigning to an identifier that doesn’t exist in the current chain of scopes triggers a runtime error (“… is not defined.”).
