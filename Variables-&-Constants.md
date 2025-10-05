@@ -11,7 +11,7 @@ This page documents variable declaration, initialization, assignment, scoping, a
 
 # Syntax
 
-## 1.1 Declaration
+## Declaration
 
 ```kroma
 let x;             // declared, value = null
