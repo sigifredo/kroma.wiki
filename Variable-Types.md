@@ -88,10 +88,25 @@ print ok;   // true
 * Literal syntax: `[elem1, elem2, ...]`
 * Elements can be any `Value` (including nested lists).
 * Printed form shows bracketed elements, e.g., `[1, 2]`.
+* Access: elements are accessed using the `[]` operator.
+  * Indexing starts at 0.
+  * Negative indices count from the end (`-1` is the last element, `-2` the one before, etc.).
+  * Accessing an out-of-range index raises a runtime error.
 
 ```kroma
 let xs = [1, 2, "kroma", true];
-print xs;     // [1, 2, kroma, true]
+print xs;        // [1, 2, kroma, true]
+
+print xs[0];     // 1
+print xs[2];     // kroma
+
+# negative indices
+print xs[-1];    // true
+print xs[-2];    // kroma
+
+# nested lists
+let nested = [[10, 20], [30, 40]];
+print nested[0][1];   // 20
 ```
 
 # Notes & Current Limits
